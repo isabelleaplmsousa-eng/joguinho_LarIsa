@@ -493,6 +493,34 @@ function desenharSelecao() {
   ctx.fillText("[CLIQUE OU 2]", blocoP2.x + 110, blocoP2.y + 205);
 }
 
+const musicaP1 = new Audio("assets/musica_p1.mp3");
+musicaP1.loop = true;   // faz a música repetir enquanto joga
+musicaP1.volume = 0.5;  // volume de 0.0 a 1.0
+
+const musicaP2 = new Audio("assets/musica_p2.mp3");
+musicaP2.loop = true;
+musicaP2.volume = 0.5;
+
+function iniciarJogoComPersonagem(numeroPersonagem) {
+  personagemSelecionado = numeroPersonagem;
+  estado = "JOGANDO";
+
+  pararMusicas();
+
+  if (personagemSelecionado === 1) {
+    musicaP1.play().catch(() => {});
+  } else {
+    musicaP2.play().catch(() => {});
+  }
+}
+
+function pararMusicas() {
+  musicaP1.pause();
+  musicaP1.currentTime = 0;
+  musicaP2.pause();
+  musicaP2.currentTime = 0;
+}
+
 // TELA 3: JOGO INFINITO
 function desenharJogando() {
   desenharCenario();

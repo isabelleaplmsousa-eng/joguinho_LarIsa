@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LariIsa: Note &amp; Light</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topo">
+    <h1>LARIISA: NOTE &amp; LIGHT</h1>
+    <p class="subtitulo">Bangtan &amp; Death Note // Endless Runner</p>
+  </header>
+
+  <main class="container">
+    <section class="palco-jogo">
+      <canvas id="gameCanvas" width="800" height="450"></canvas>
+    </section>
+
+    <section class="info-grid">
+      <div class="card">
+        <h2>CONTROLES</h2>
+        <ul>
+          <li><span class="destaque-roxo">[ESPAÇO] ou [W]</span> — Pular (pulo duplo!)</li>
+          <li><span class="destaque-roxo">[S] ou [SETA BAIXO]</span> — Abaixar (desvia dos obstáculos altos)</li>
+          <li><span class="destaque-roxo">[MOUSE / 1 / 2]</span> — Escolhe a personagem nos blocos</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>AS 2 ROTAS</h2>
+        <ul>
+          <li><span class="destaque-roxo">Bloco 1 (Personagem 1):</span> Libera os 5 objetos exclusivos da rota 1</li>
+          <li><span class="destaque-vermelho">Bloco 2 (Personagem 2):</span> Libera os 5 objetos exclusivos da rota 2</li>
+          <li><span class="destaque-roxo">Bônus:</span> Escudo, +1 vida e pontos</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card creditos">
+      <h2>CRÉDITOS DA DUPLA</h2>
+      <div class="trio-lista">
+        <div>
+          <strong>Game Design &amp; Arte</strong>
+          <p>Isabelle</p>
+        </div>
+        <div>
+          <strong>Lógica &amp; Física</strong>
+          <p>Larissa</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
